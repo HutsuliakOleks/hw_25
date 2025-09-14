@@ -1,0 +1,31 @@
+.square_container {
+  position: absolute;
+  width: 1000px;
+  height: 1000px;
+}
+
+.square_box {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  list-style: none;
+}
+
+.square_box:nth-child(1) {
+  background-color: lightcoral;
+  top: 100px;
+  left: 200px;
+    z-index: 0;
+}
+.square_box:nth-child(2) {
+  background-color: cornflowerblue;
+  top: 225px;
+  left: 325px;
+  z-index: 1;
+}
+.square_box:nth-child(3) {
+  background-color: springgreen;
+  top: 350px;
+  left: 450px;
+    z-index: 0;
+}
