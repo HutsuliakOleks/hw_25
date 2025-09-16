@@ -1,11 +1,11 @@
 .square_container {
-  position: absolute;
+  position: relative;
   width: 1000px;
   height: 1000px;
 }
 
 .square_box {
-  position: absolute;
+  position: relative;
   width: 250px;
   height: 250px;
   list-style: none;
@@ -19,13 +19,13 @@
 }
 .square_box:nth-child(2) {
   background-color: cornflowerblue;
-  top: 225px;
-  left: 325px;
+  top: 0px;
+  left: 350px;
   z-index: 1;
 }
 .square_box:nth-child(3) {
   background-color: springgreen;
-  top: 350px;
-  left: 450px;
+  top: -100px;
+  left: 500px;
     z-index: 0;
 }
